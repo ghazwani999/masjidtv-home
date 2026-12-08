@@ -124,6 +124,9 @@ def mouth(d, o, s, te, ang):
 def compose(k, E, V, out):
     si = min(3150, int(k * 25 / FPS) + 1)
     im = cv2.imread(os.path.join(D, f'src/{si:05d}.png'))
+    compose_img(im, E[si - 1] * 2, V[0][k], V[1][k], V[2][k]).save(out, compress_level=1)
+
+def compose_img(im, E2, o, s, te):
     im = cv2.resize(im, None, fx=2, fy=2, interpolation=cv2.INTER_LANCZOS4).astype(np.float32)
     b, g, r = im[..., 0], im[..., 1], im[..., 2]
     gd = g - np.maximum(r, b)
@@ -140,7 +143,7 @@ def compose(k, E, V, out):
     im = im * (1 - band) + fill * band
     im = cv2.bilateralFilter(im, 7, 28, 4)
     bl = cv2.GaussianBlur(im, (0, 0), 1.6); im = np.clip(im + (im - bl) * 0.6, 0, 255)
-    x1, y1, x2, y2 = E[si - 1] * 2; mx, my = (x1 + x2) / 2, (y1 + y2) / 2; d = math.hypot(x2 - x1, y2 - y1)
+    x1, y1, x2, y2 = E2; mx, my = (x1 + x2) / 2, (y1 + y2) / 2; d = math.hypot(x2 - x1, y2 - y1)
     ang = math.degrees(math.atan2(y2 - y1, x2 - x1))
     ax, ay = mx - math.sin(math.radians(ang)) * d * 0.86, my + math.cos(math.radians(ang)) * d * 0.86
     # erase original mouth: non-skin, non-green pixels near the anchor
@@ -156,11 +159,9 @@ def compose(k, E, V, out):
     im[Y0:Y1, X0:X1] = pr * (1 - m) + skin * m
     rgba = np.dstack([im[..., 2], im[..., 1], im[..., 0], a * 255]).clip(0, 255).astype(np.uint8)
     base = Image.fromarray(rgba, 'RGBA')
-    o, s, te = V[0][k], V[1][k], V[2][k]
     mo = mouth(d, o, s, te, ang)
     base.alpha_composite(mo, (int(round(ax - mo.width / 2)), int(round(ay - mo.height / 2))))
-    base = base.crop(tuple(c * 2 for c in CROP)).resize(OUT, Image.LANCZOS).transpose(Image.FLIP_LEFT_RIGHT)
-    base.save(out, compress_level=1)
+    return base.crop(tuple(c * 2 for c in CROP)).resize(OUT, Image.LANCZOS).transpose(Image.FLIP_LEFT_RIGHT)
 
 def render(ks, outdir):
     E = np.load(os.path.join(D, 'eyes.npy')); V = np.load(os.path.join(D, 'vis.npy'))
