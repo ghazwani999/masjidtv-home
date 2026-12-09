@@ -382,46 +382,44 @@ html+=`<section class="sc" id="s14"><div class="cam"><div class="bgl"></div><div
  <pattern id="zri" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="url(#gld)"/><path d="M0 5L5 0L10 5L5 10Z" fill="none" stroke="#7a4f12" stroke-width=".9" opacity=".7"/></pattern>
  <radialGradient id="skn" cx=".42" cy=".38" r=".75"><stop offset="0" stop-color="#e8bd93"/><stop offset=".7" stop-color="#d7a47a"/><stop offset="1" stop-color="#bf8961"/></radialGradient>
  <linearGradient id="skh" x1="0" x2="1"><stop offset="0" stop-color="#c99268"/><stop offset=".5" stop-color="#e3b68c"/><stop offset="1" stop-color="#c38c63"/></linearGradient>
- <linearGradient id="brd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c221c"/><stop offset="1" stop-color="#141010"/></linearGradient>
+ <linearGradient id="brd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a20"/><stop offset="1" stop-color="#1e1612"/></linearGradient>
  <radialGradient id="irs" cx=".4" cy=".4" r=".6"><stop offset="0" stop-color="#6b4527"/><stop offset="1" stop-color="#2b1a0f"/></radialGradient>
  <filter id="sft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.4"/></filter>
  <filter id="sft4" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5"/></filter>
  <clipPath id="mcl"><path id="mcp" d=""/></clipPath>
  <clipPath id="fcl"><path d="M180 316C180 252 212 232 250 232C288 232 320 252 320 316C320 380 292 424 250 426C208 424 180 380 180 316Z"/></clipPath>
+
+ <pattern id="shk" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#fbf9f6"/><rect width="5" height="5" fill="#c8202f"/><rect x="6.5" y="6.5" width="2" height="2" fill="#d9555f"/></pattern>
+ <pattern id="shb" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="18" height="18" fill="#d0303c"/><path d="M9 1L17 9L9 17L1 9Z" fill="none" stroke="#fbf1ee" stroke-width="1.6"/><rect x="7" y="7" width="4" height="4" fill="#fbf1ee"/><path d="M0 0h3v3H0zM15 0h3v3h-3zM0 15h3v3H0zM15 15h3v3h-3z" fill="#f7c9cc"/></pattern>
+ <linearGradient id="thw" x1="0" x2="1"><stop offset="0" stop-color="#dfe6ee"/><stop offset=".22" stop-color="#f6f8fb"/><stop offset=".55" stop-color="#ffffff"/><stop offset="1" stop-color="#d9e1ea"/></linearGradient>
+ <linearGradient id="slw" x1="0" x2="1"><stop offset="0" stop-color="#e3e9f0"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#d3dce6"/></linearGradient>
+ <clipPath id="tcl"><path d="M182 262C176 300 180 344 188 384C194 420 204 446 206 486C208 570 200 670 196 760L118 744C124 650 130 560 138 486C144 420 150 340 160 270Z"/></clipPath>
 </defs>
 <g id="sahb">
  <!-- shemagh back drape (behind body) -->
- <path d="M168 250C140 320 128 400 112 500L388 500C374 400 360 320 332 250Z" fill="url(#shm)"/>
+ <path d="M168 250C140 320 128 400 112 500L388 500C374 400 360 320 332 250Z" fill="url(#shk)"/>
  <path d="M168 250C140 320 128 400 112 500L388 500C374 400 360 320 332 250Z" fill="#000" opacity=".28"/>
 </g>
 <g id="sab">
- <!-- thobe -->
- <path d="M206 438C170 450 150 470 140 520L118 1100L382 1100L360 520C350 470 330 450 294 438Z" fill="url(#thb)"/>
- <path d="M250 470V760" stroke="#d6d5cc" stroke-width="2.5"/>
- <circle cx="250" cy="492" r="3.6" fill="#e8d9a8" stroke="#b99b55" stroke-width="1"/><circle cx="250" cy="530" r="3.6" fill="#e8d9a8" stroke="#b99b55" stroke-width="1"/>
- <!-- neck + saudi band collar -->
+ <!-- thobe torso -->
+ <path d="M214 440C170 452 120 462 98 500C82 530 80 600 78 700L70 1100L430 1100L422 700C420 600 418 530 402 500C380 462 330 452 286 440Z" fill="url(#thw)"/>
+ <path d="M98 500C82 530 80 600 78 700" fill="none" stroke="#c9d3de" stroke-width="2"/>
+ <path d="M150 700C146 820 140 960 136 1100M352 700C356 820 362 960 366 1100" stroke="#d6dee8" stroke-width="5" fill="none" opacity=".8"/>
+ <path d="M244 470L256 470L256 650L244 650Z" fill="#f3f6f9" stroke="#d0d9e3" stroke-width="1.6"/>
+ <path d="M250 650V1100" stroke="#e1e7ee" stroke-width="2.5"/>
+ <!-- chest pocket -->
+ <path d="M300 556L356 552L358 616L302 620Z" fill="#eef2f7" stroke="#cbd5e0" stroke-width="1.6"/>
+ <path d="M300 566L356 562" stroke="#cbd5e0" stroke-width="1.4"/>
+ <!-- neck + band collar -->
  <path d="M222 380L278 380L282 446L218 446Z" fill="#c38c63"/>
  <path d="M222 396C240 412 262 412 278 396L280 420C262 432 238 432 220 420Z" fill="#a8744f" opacity=".55" filter="url(#sft)"/>
- <path d="M212 436C230 452 270 452 288 436L292 456C272 474 228 474 208 456Z" fill="#f7f7f2" stroke="#d2d1c8" stroke-width="1.5"/>
- <path d="M246 458L250 474L254 458" fill="none" stroke="#d2d1c8" stroke-width="1.5"/>
- <!-- bisht: back collar band -->
- <path d="M188 440C210 426 290 426 312 440L318 458C292 446 208 446 182 458Z" fill="url(#zri)"/>
- <!-- bisht left panel -->
- <path d="M190 450C140 462 92 486 70 540C58 600 48 800 40 1100L196 1100C192 900 192 700 206 470Z" fill="url(#bsh)"/>
- <path d="M200 458C188 650 186 880 190 1100" fill="none" stroke="url(#zri)" stroke-width="15"/>
- <path d="M200 458C188 650 186 880 190 1100" fill="none" stroke="#fbe6a6" stroke-width="1.2" stroke-dasharray="2 5" opacity=".8" transform="translate(-6 0)"/>
- <path d="M70 540C92 486 140 462 190 450" fill="none" stroke="#5a4636" stroke-width="2" opacity=".8"/>
- <!-- bisht right panel -->
- <path d="M310 450C360 462 408 486 430 540C442 600 452 800 460 1100L304 1100C308 900 308 700 294 470Z" fill="url(#bsh2)"/>
- <path d="M300 458C312 650 314 880 310 1100" fill="none" stroke="url(#zri)" stroke-width="15"/>
- <path d="M300 458C312 650 314 880 310 1100" fill="none" stroke="#fbe6a6" stroke-width="1.2" stroke-dasharray="2 5" opacity=".8" transform="translate(6 0)"/>
- <path d="M300 520C292 640 286 760 284 900" stroke="#000" stroke-opacity=".08" stroke-width="12" fill="none" filter="url(#sft4)"/>
- <!-- left arm (bisht sleeve, relaxed) -->
+ <path d="M210 432C230 448 270 448 290 432L294 462C272 480 228 480 206 462Z" fill="#fbfcfe" stroke="#cdd6e0" stroke-width="1.6"/>
+ <path d="M244 474V466M256 474V466" stroke="#cdd6e0" stroke-width="1.4"/>
+ <!-- left arm (white sleeve, relaxed) -->
  <g id="sal">
-  <path d="M84 520C62 560 54 680 58 860L60 1100L158 1100C154 820 150 690 140 560C130 520 104 508 84 520Z" fill="url(#bsh)"/>
-  <path d="M140 600C146 700 150 820 152 1000" fill="none" stroke="#000" stroke-opacity=".25" stroke-width="3"/>
+  <path d="M100 500C76 520 66 600 64 760L62 1100L152 1100C150 900 148 740 144 620C142 560 128 508 100 500Z" fill="url(#slw)"/>
+  <path d="M142 620C146 760 150 900 152 1100" fill="none" stroke="#c6d0dc" stroke-width="2"/>
  </g>
- <!-- head -->
  <g id="sah">
   <!-- face -->
   <path d="M180 316C180 252 212 232 250 232C288 232 320 252 320 316C320 380 292 424 250 426C208 424 180 380 180 316Z" fill="url(#skn)"/>
@@ -432,7 +430,7 @@ html+=`<section class="sc" id="s14"><div class="cam"><div class="bgl"></div><div
    <path d="M180 260H320V282H180Z" fill="#7a4e30" opacity=".35" filter="url(#sft4)"/>
   </g>
   <!-- beard -->
-  <path d="M184 326C184 394 214 434 250 436C286 434 316 394 316 326C312 352 304 370 294 378C284 360 266 356 250 358C234 356 216 360 206 378C196 370 188 352 184 326Z" fill="url(#brd)"/>
+  <path d="M186 330C188 390 216 426 250 428C284 426 312 390 314 330C312 352 304 370 294 378C284 360 266 356 250 358C234 356 216 360 206 378C196 370 188 352 184 326Z" fill="url(#brd)"/>
   <path d="M184 326C186 340 190 352 196 362" fill="none" stroke="#2c221c" stroke-width="3" opacity=".5" filter="url(#sft)"/>
   <path d="M316 326C314 340 310 352 304 362" fill="none" stroke="#2c221c" stroke-width="3" opacity=".5" filter="url(#sft)"/>
   <!-- eyes -->
@@ -455,20 +453,26 @@ html+=`<section class="sc" id="s14"><div class="cam"><div class="bgl"></div><div
   </g>
   <!-- mustache -->
   <path d="M220 362C232 351 244 352 250 356C256 352 268 351 280 362C272 366 262 364 250 366C238 364 228 366 220 362Z" fill="url(#brd)"/>
-  <!-- shemagh: left side (falls on chest) -->
-  <path d="M182 262C176 300 180 344 188 384C194 420 204 446 206 486C208 570 200 670 196 760L118 744C124 650 130 560 138 486C144 420 150 340 160 270Z" fill="url(#shm)"/>
-  <path d="M182 262C176 300 180 344 188 384C194 420 204 446 206 486C208 570 200 670 196 760L118 744C124 650 130 560 138 486C144 420 150 340 160 270Z" fill="url(#shs)"/>
-  <path d="M168 420C164 520 158 620 150 740" stroke="#000" stroke-opacity=".14" stroke-width="7" fill="none" filter="url(#sft)"/>
-  <path d="M118 744L196 760" stroke="#fbf9f4" stroke-width="5"/>
-  <path d="M122 747v14M130 749v15M138 750v13M146 752v15M154 754v13M162 755v15M170 757v13M178 758v15M186 760v13M194 761v14" stroke="#c9b9a6" stroke-width="3" stroke-linecap="round"/>
+  <!-- shemagh: left side (falls on chest, decorated border) -->
+  <path d="M182 262C176 300 180 344 188 384C194 420 204 446 206 486C208 570 200 670 196 760L118 744C124 650 130 560 138 486C144 420 150 340 160 270Z" fill="url(#shk)"/>
+  <g clip-path="url(#tcl)">
+   <path d="M100 612L230 638L230 700L100 674Z" fill="url(#shb)"/>
+   <path d="M100 596L230 622M100 604L230 630" stroke="#c8202f" stroke-width="3.5"/>
+   <path d="M100 688L230 714" stroke="#c8202f" stroke-width="4"/>
+   <path d="M100 700L230 726L230 800L100 774Z" fill="#fbf9f6"/>
+   <path d="M100 716L230 742M100 726L230 752" stroke="#c8202f" stroke-width="2.6"/>
+   <path d="M182 262C176 300 180 344 188 384C194 420 204 446 206 486C208 570 200 670 196 760L118 744C124 650 130 560 138 486C144 420 150 340 160 270Z" fill="url(#shs)"/>
+  </g>
+  <path d="M168 420C164 520 158 620 150 740" stroke="#000" stroke-opacity=".12" stroke-width="7" fill="none" filter="url(#sft)"/>
+  <path d="M122 747v14M130 749v15M138 750v13M146 752v15M154 754v13M162 755v15M170 757v13M178 758v15M186 760v13M194 761v14" stroke="#d24a55" stroke-width="2.6" stroke-linecap="round"/>
   <path d="M182 262C176 300 180 344 188 384C194 420 204 446 206 486" fill="none" stroke="#fbf9f4" stroke-width="3.5"/>
   <!-- shemagh: right side (thrown back over shoulder) -->
-  <path d="M318 262C324 300 320 344 312 384C308 414 316 444 344 462C372 478 404 474 420 462C398 430 374 380 362 318C358 290 350 272 340 262Z" fill="url(#shm)"/>
+  <path d="M318 262C324 300 320 344 312 384C308 414 316 444 344 462C372 478 404 474 420 462C398 430 374 380 362 318C358 290 350 272 340 262Z" fill="url(#shk)"/>
   <path d="M318 262C324 300 320 344 312 384C308 414 316 444 344 462C372 478 404 474 420 462C398 430 374 380 362 318C358 290 350 272 340 262Z" fill="url(#shs)"/>
   <path d="M330 420C350 440 380 452 412 456" stroke="#000" stroke-opacity=".15" stroke-width="6" fill="none" filter="url(#sft)"/>
   <path d="M318 262C324 300 320 344 312 384C308 414 316 444 344 462" fill="none" stroke="#fbf9f4" stroke-width="3.5"/>
   <!-- shemagh crown -->
-  <path d="M170 276C164 214 202 172 250 170C298 172 336 214 330 276C302 266 278 262 262 258L250 246L238 258C222 262 198 266 170 276Z" fill="url(#shm)"/>
+  <path d="M170 276C164 214 202 172 250 170C298 172 336 214 330 276C302 266 278 262 262 258L250 246L238 258C222 262 198 266 170 276Z" fill="url(#shk)"/>
   <path d="M170 276C164 214 202 172 250 170C298 172 336 214 330 276C302 266 278 262 262 258L250 246L238 258C222 262 198 266 170 276Z" fill="url(#shs)"/>
   <path d="M250 246L250 196" stroke="#000" stroke-opacity=".16" stroke-width="5" filter="url(#sft)"/>
   <path d="M214 196C232 186 270 186 290 196" stroke="#fff" stroke-opacity=".35" stroke-width="10" fill="none" filter="url(#sft4)"/>
@@ -481,18 +485,17 @@ html+=`<section class="sc" id="s14"><div class="cam"><div class="bgl"></div><div
   <path d="M186 226A64 14 0 0 0 314 226M188 240A62 13 0 0 0 312 240" fill="none" stroke="#6a6a6a" stroke-width="1.8" opacity=".85"/>
  </g>
  <!-- right arm (gesturing) -->
- <g id="sar">
-  <path d="M352 480C398 472 444 500 450 556L458 708L392 716L378 560C374 520 366 496 352 480Z" fill="url(#bsh2)"/>
-  <path d="M352 480C398 472 444 500 450 556" fill="none" stroke="#5a4636" stroke-width="2" opacity=".8"/>
+<g id="sar">
+  <path d="M356 472C402 470 440 496 446 552L456 708L390 716L376 560C372 520 368 492 356 472Z" fill="url(#slw)"/>
+  <path d="M390 716L378 560" stroke="#c6d0dc" stroke-width="2" fill="none"/>
   <g id="saf">
-   <path d="M390 690L458 688L470 868L396 876Z" fill="url(#bsh2)"/>
-   <path d="M396 874C420 880 448 878 470 866" fill="none" stroke="#4d3b2e" stroke-width="2"/>
-   <path d="M404 864L462 860L464 884L406 888Z" fill="#f4f4ee" stroke="#d6d5cc" stroke-width="1.5"/>
+   <path d="M390 690L456 688L464 868L400 874Z" fill="url(#slw)"/>
+   <path d="M400 846L462 842L464 874L402 878Z" fill="#f2f5f9" stroke="#c9d3de" stroke-width="1.6"/>
    <g id="sahand">
-    <path d="M408 884C402 910 404 940 418 958C426 966 438 966 444 958L450 940C452 930 456 914 458 884Z" fill="url(#skh)"/>
-    <path d="M452 896C466 900 476 912 474 924C472 932 464 932 460 924L454 914Z" fill="url(#skh)"/>
-    <path d="M418 958C418 976 424 986 430 984C436 982 436 970 434 958M432 962C434 980 440 990 446 986C452 982 450 968 446 956M444 954C450 970 456 976 460 972C464 968 460 954 452 944" fill="url(#skh)" stroke="#b17b54" stroke-width="1.6"/>
-    <path d="M412 940C420 948 432 950 444 946" fill="none" stroke="#b17b54" stroke-width="1.6" opacity=".7"/>
+    <path d="M408 876C402 904 404 936 418 954C426 962 438 962 444 954L450 936C452 926 456 910 458 876Z" fill="url(#skh)"/>
+    <path d="M452 890C466 894 476 906 474 918C472 926 464 926 460 918L454 908Z" fill="url(#skh)"/>
+    <path d="M418 954C418 972 424 982 430 980C436 978 436 966 434 954M432 958C434 976 440 986 446 982C452 978 450 964 446 952M444 950C450 966 456 972 460 968C464 964 460 950 452 940" fill="url(#skh)" stroke="#b17b54" stroke-width="1.6"/>
+    <path d="M412 936C420 944 432 946 444 942" fill="none" stroke="#b17b54" stroke-width="1.6" opacity=".7"/>
    </g>
   </g>
  </g>
