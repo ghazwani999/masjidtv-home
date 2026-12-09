@@ -380,7 +380,7 @@ html+=`<section class="sc" id="s14"><div class="cam"><div class="bgl"></div><div
 <g id="sab">
  <ellipse cx="380" cy="790" rx="150" ry="10" fill="#000" opacity=".3"/>
  <image href="char.png" x="190" y="0" width="370" height="783"/>
- <path d="M449 250C452 330 462 430 470 500C474 560 477 640 480 783" fill="none" stroke="#d8e0eb" stroke-width="2"/>
+ <path d="M450 262C453 330 460 420 466 480C470 560 473 640 477 783" fill="none" stroke="#d3dbe7" stroke-width="2.4"/>
  <!-- blink lids -->
  <g id="lid" opacity="0">
   <path d="M364 75Q373 71 382 75L382 82Q373 84 364 81Z" fill="#eaa385"/>
@@ -396,28 +396,24 @@ html+=`<section class="sc" id="s14"><div class="cam"><div class="bgl"></div><div
   <path id="mline" fill="none" stroke="#5c2219" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
  </g>
  <!-- right arm (presenting) -->
- <circle cx="466" cy="262" r="20" fill="#f3f6fa"/>
+ <path d="M432 220C452 222 462 232 462 252C463 268 459 284 453 298L445 302L440 236Z" fill="#f8f9fc"/>
  <g id="sar">
-  <path d="M446 250C452 240 474 238 486 252C492 300 497 350 501 394L459 396C455 350 450 300 446 250Z" fill="url(#slv)"/>
-  <path d="M452 270C455 320 459 360 462 394" fill="none" stroke="#d3dce8" stroke-width="5" stroke-linecap="round"/>
   <g id="saf">
-   <path d="M458 386L501 386C507 430 513 470 517 508L472 514C468 470 463 430 458 386Z" fill="url(#slv)"/>
-   <path d="M463 400C466 440 470 480 474 508" fill="none" stroke="#d3dce8" stroke-width="5" stroke-linecap="round"/>
-   <path d="M471 504L517 500L518 514L472 518Z" fill="#eef2f7" stroke="#d2dae6" stroke-width="1"/>
+   <image href="arm_f.png" x="459" y="384" width="80" height="146"/>
    <g id="sahand">
-    <g id="hr">
-     <path d="M478 512C474 534 478 554 488 568C494 580 504 590 514 588C522 586 528 576 530 562C532 546 528 528 512 510Z" fill="url(#skh)"/>
-     <path d="M486 524C480 540 482 556 490 562" fill="none" stroke="#d27d5b" stroke-width="1.6" stroke-linecap="round"/>
-     <path d="M504 572C508 580 514 584 520 582M512 566C516 574 522 578 527 574" fill="none" stroke="#d27d5b" stroke-width="1.3" stroke-linecap="round"/>
-    </g>
+    <image id="hr" href="arm_h.png" x="485" y="498" width="50" height="102"/>
     <g id="ho" opacity="0">
-     <path d="M478 512L512 510C516 524 518 540 516 552L482 556C478 542 476 526 478 512Z" fill="url(#skh)"/>
-     <path d="M484 552L484 590M492 553L493 596M500 553L502 594M508 552L511 586" stroke="#f0a07b" stroke-width="7.5" stroke-linecap="round"/>
-     <path d="M488 572V586M496 574V590M504 572V588" stroke="#d98663" stroke-width="1" opacity=".6"/>
-     <path d="M512 522C522 524 530 532 532 542C532 548 526 548 524 542L514 534Z" fill="#f2a47f"/>
+     <path d="M486 508C483 528 484 546 488 560L517 558C520 544 521 526 519 508Z" fill="#f8a882"/>
+     <path d="M486 510C484 530 486 548 489 560L495 560C492 546 491 528 493 510Z" fill="#dc6f52"/>
+     <path d="M490 556L490 588M497 557L498 596M504 557L506 594M511 556L514 585" stroke="#f8a882" stroke-width="7.4" stroke-linecap="round"/>
+     <path d="M490 560L490 588" stroke="#e98864" stroke-width="7.4" stroke-linecap="round"/>
+     <path d="M493.6 566V590M500.8 566V594M507.8 566V590" stroke="#d96a4e" stroke-width="1.1" opacity=".75"/>
+     <path d="M518 520C528 522 537 530 539 541C540 547 534 549 531 544L519 535Z" fill="#f4a07a"/>
+     <path d="M519 530C525 533 530 538 532 543" fill="none" stroke="#d96a4e" stroke-width="1.2"/>
     </g>
    </g>
   </g>
+  <image href="arm_u.png" x="447.5" y="240" width="49.5" height="162"/>
  </g>
 </g></svg><div id="vig" class="ov"></div>
 <svg id="grain" class="ov" width="1080" height="1920"><filter id="gn"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#gn)"/></svg>
@@ -525,7 +521,7 @@ function saU(t){
   let g=0,bump=0;for(const G of SG){if(t>G.a-.1&&t<G.b+.1){const up=pr(t,G.a,.5,E.back),dn=1-pr(t,G.b-.55,.55,E.inOut);g=Math.min(up,dn)}for(const e of G.ev)bump+=Math.exp(-Math.pow((t-e-.05)/.2,2))}
   bump=Math.min(1,bump);const talk=o*(.6+.4*Math.sin(t*8.3));
   const ua=lerp(-3,-30,g)-4*bump*g+Math.sin(t*1.1)*1+1.2*talk*(1-g), fa=lerp(-5,-62,g)-8*bump*g-3*talk*g;
-  sar.setAttribute('transform',`rotate(${ua} 466 262)`);saf.setAttribute('transform',`rotate(${fa} 480 391)`);hand.setAttribute('transform',`rotate(${-10*g+4*talk*g} 494 510)`);
+  sar.setAttribute('transform',`rotate(${ua} 466 262)`);saf.setAttribute('transform',`rotate(${fa} 478 393)`);hand.setAttribute('transform',`rotate(${-10*g+4*talk*g} 500 510)`);
   const hg=E.inOut(clamp((g-.25)/.5,0,1));ho.setAttribute('opacity',hg);hr.setAttribute('opacity',1-hg);
   sab.setAttribute('transform',`translate(0 ${Math.sin(t*1.6)*1.2+bump*.8}) rotate(${Math.sin(t*.5)*.5+talk*.25} 380 783)`);
   const ph=(t*.29+.37)%1;lid.setAttribute('opacity',ph<.03?1:0);
